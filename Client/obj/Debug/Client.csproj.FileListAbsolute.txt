@@ -1,0 +1,7 @@
+C:\Users\LENOVO\Downloads\AsyncRAT-C-Sharp-master\AsyncRAT-C#\Binaries\Debug\Stub\Stub.exe.config
+C:\Users\LENOVO\Downloads\AsyncRAT-C-Sharp-master\AsyncRAT-C#\Client\obj\Debug\Client.csproj.AssemblyReference.cache
+C:\Users\LENOVO\Downloads\AsyncRAT-C-Sharp-master\AsyncRAT-C#\Client\obj\Debug\Client.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\Downloads\AsyncRAT-C-Sharp-master\AsyncRAT-C#\Client\obj\Debug\Stub.exe
+C:\Users\LENOVO\Downloads\AsyncRAT-C-Sharp-master\AsyncRAT-C#\Client\obj\Debug\Stub.pdb
+C:\Users\LENOVO\Downloads\AsyncRAT-C-Sharp-master\AsyncRAT-C#\Client\obj\Debug\Client.csproj.Fody.CopyLocal.cache
+C:\Users\LENOVO\Downloads\AsyncRAT-C-Sharp-master\AsyncRAT-C#\Client\obj\Debug\Client.csproj.Fody.RuntimeCopyLocal.cache

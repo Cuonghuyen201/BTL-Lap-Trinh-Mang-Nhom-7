@@ -1,0 +1,23 @@
+{
+  "solution": {
+    "path": "AsyncRAT-Sharp.sln",
+    "projects": [
+      "Client\\Client.csproj",
+      "MessagePack\\MessagePackLib.csproj",
+      "Plugin\\Chat\\Chat\\Chat.csproj",
+      "Plugin\\Extra\\Extra\\Extra.csproj",
+      "Plugin\\FileManager\\FileManager\\FileManager.csproj",
+      "Plugin\\FileSearcher\\FileSearcher\\FileSearcher.csproj",
+      "Plugin\\LimeLogger\\LimeLogger\\LimeLogger.csproj",
+      "Plugin\\Miscellaneous\\Miscellaneous\\Miscellaneous.csproj",
+      "Plugin\\Options\\Options\\Options.csproj",
+      "Plugin\\ProcessManager\\ProcessManager\\ProcessManager.csproj",
+      "Plugin\\Recovery\\Recovery\\Recovery.csproj",
+      "Plugin\\RemoteCamera\\RemoteCamera\\RemoteCamera.csproj",
+      "Plugin\\RemoteDesktop\\RemoteDesktop\\RemoteDesktop.csproj",
+      "Plugin\\SendFile\\SendFile\\SendFile.csproj",
+      "Plugin\\SendMemory\\SendMemory\\SendMemory.csproj",
+      "Server\\Server.csproj"
+    ]
+  }
+}

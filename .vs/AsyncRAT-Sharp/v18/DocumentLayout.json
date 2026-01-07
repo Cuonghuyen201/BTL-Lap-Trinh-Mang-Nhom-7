@@ -1,0 +1,372 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7767C300-5FD5-4A5D-9D4C-59559CCE48A3}|Server\\Server.csproj|c:\\users\\lenovo\\downloads\\asyncrat-c-sharp-master\\asyncrat-c#\\server\\forms\\formblockclients.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7767C300-5FD5-4A5D-9D4C-59559CCE48A3}|Server\\Server.csproj|solutionrelative:server\\forms\\formblockclients.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7767C300-5FD5-4A5D-9D4C-59559CCE48A3}|Server\\Server.csproj|c:\\users\\lenovo\\downloads\\asyncrat-c-sharp-master\\asyncrat-c#\\server\\forms\\formabout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7767C300-5FD5-4A5D-9D4C-59559CCE48A3}|Server\\Server.csproj|solutionrelative:server\\forms\\formabout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7767C300-5FD5-4A5D-9D4C-59559CCE48A3}|Server\\Server.csproj|c:\\users\\lenovo\\downloads\\asyncrat-c-sharp-master\\asyncrat-c#\\server\\forms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7767C300-5FD5-4A5D-9D4C-59559CCE48A3}|Server\\Server.csproj|solutionrelative:server\\forms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3C49F45-2589-4E04-9C50-71B6035C14AE}|Client\\Client.csproj|C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\client\\connection\\clientsocket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3C49F45-2589-4E04-9C50-71B6035C14AE}|Client\\Client.csproj|solutionrelative:client\\connection\\clientsocket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7767C300-5FD5-4A5D-9D4C-59559CCE48A3}|Server\\Server.csproj|c:\\users\\lenovo\\downloads\\asyncrat-c-sharp-master\\asyncrat-c#\\server\\forms\\formabout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7767C300-5FD5-4A5D-9D4C-59559CCE48A3}|Server\\Server.csproj|solutionrelative:server\\forms\\formabout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7767C300-5FD5-4A5D-9D4C-59559CCE48A3}|Server\\Server.csproj|c:\\users\\lenovo\\downloads\\asyncrat-c-sharp-master\\asyncrat-c#\\server\\handle packet\\handlechat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7767C300-5FD5-4A5D-9D4C-59559CCE48A3}|Server\\Server.csproj|solutionrelative:server\\handle packet\\handlechat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7767C300-5FD5-4A5D-9D4C-59559CCE48A3}|Server\\Server.csproj|C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\server\\connection\\clients.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7767C300-5FD5-4A5D-9D4C-59559CCE48A3}|Server\\Server.csproj|solutionrelative:server\\connection\\clients.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7767C300-5FD5-4A5D-9D4C-59559CCE48A3}|Server\\Server.csproj|C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\server\\connection\\listener.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7767C300-5FD5-4A5D-9D4C-59559CCE48A3}|Server\\Server.csproj|solutionrelative:server\\connection\\listener.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3C49F45-2589-4E04-9C50-71B6035C14AE}|Client\\Client.csproj|c:\\users\\lenovo\\downloads\\asyncrat-c-sharp-master\\asyncrat-c#\\client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3C49F45-2589-4E04-9C50-71B6035C14AE}|Client\\Client.csproj|solutionrelative:client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3C49F45-2589-4E04-9C50-71B6035C14AE}|Client\\Client.csproj|C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\client\\settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3C49F45-2589-4E04-9C50-71B6035C14AE}|Client\\Client.csproj|solutionrelative:client\\settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DE42DA3-BE99-4E7E-A3D2-3F65E7C1ABCE}|Plugin\\SendFile\\SendFile\\SendFile.csproj|c:\\users\\lenovo\\downloads\\asyncrat-c-sharp-master\\asyncrat-c#\\plugin\\sendfile\\sendfile\\connection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DE42DA3-BE99-4E7E-A3D2-3F65E7C1ABCE}|Plugin\\SendFile\\SendFile\\SendFile.csproj|solutionrelative:plugin\\sendfile\\sendfile\\connection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE03FAA9-C9E8-4766-BD4E-5CD54C7F13D3}|Plugin\\Chat\\Chat\\Chat.csproj|c:\\users\\lenovo\\downloads\\asyncrat-c-sharp-master\\asyncrat-c#\\plugin\\chat\\chat\\plugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE03FAA9-C9E8-4766-BD4E-5CD54C7F13D3}|Plugin\\Chat\\Chat\\Chat.csproj|solutionrelative:plugin\\chat\\chat\\plugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE03FAA9-C9E8-4766-BD4E-5CD54C7F13D3}|Plugin\\Chat\\Chat\\Chat.csproj|c:\\users\\lenovo\\downloads\\asyncrat-c-sharp-master\\asyncrat-c#\\plugin\\chat\\chat\\packet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE03FAA9-C9E8-4766-BD4E-5CD54C7F13D3}|Plugin\\Chat\\Chat\\Chat.csproj|solutionrelative:plugin\\chat\\chat\\packet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE03FAA9-C9E8-4766-BD4E-5CD54C7F13D3}|Plugin\\Chat\\Chat\\Chat.csproj|c:\\users\\lenovo\\downloads\\asyncrat-c-sharp-master\\asyncrat-c#\\plugin\\chat\\chat\\connection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE03FAA9-C9E8-4766-BD4E-5CD54C7F13D3}|Plugin\\Chat\\Chat\\Chat.csproj|solutionrelative:plugin\\chat\\chat\\connection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7767C300-5FD5-4A5D-9D4C-59559CCE48A3}|Server\\Server.csproj|c:\\users\\lenovo\\downloads\\asyncrat-c-sharp-master\\asyncrat-c#\\server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7767C300-5FD5-4A5D-9D4C-59559CCE48A3}|Server\\Server.csproj|solutionrelative:server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7767C300-5FD5-4A5D-9D4C-59559CCE48A3}|Server\\Server.csproj|c:\\users\\lenovo\\downloads\\asyncrat-c-sharp-master\\asyncrat-c#\\server\\settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7767C300-5FD5-4A5D-9D4C-59559CCE48A3}|Server\\Server.csproj|solutionrelative:server\\settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7767C300-5FD5-4A5D-9D4C-59559CCE48A3}|Server\\Server.csproj|c:\\users\\lenovo\\downloads\\asyncrat-c-sharp-master\\asyncrat-c#\\server\\handle packet\\handlelistview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7767C300-5FD5-4A5D-9D4C-59559CCE48A3}|Server\\Server.csproj|solutionrelative:server\\handle packet\\handlelistview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7767C300-5FD5-4A5D-9D4C-59559CCE48A3}|Server\\Server.csproj|c:\\users\\lenovo\\downloads\\asyncrat-c-sharp-master\\asyncrat-c#\\server\\handle packet\\handlefilemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7767C300-5FD5-4A5D-9D4C-59559CCE48A3}|Server\\Server.csproj|solutionrelative:server\\handle packet\\handlefilemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7767C300-5FD5-4A5D-9D4C-59559CCE48A3}|Server\\Server.csproj|c:\\users\\lenovo\\downloads\\asyncrat-c-sharp-master\\asyncrat-c#\\server\\handle packet\\handledos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7767C300-5FD5-4A5D-9D4C-59559CCE48A3}|Server\\Server.csproj|solutionrelative:server\\handle packet\\handledos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3C49F45-2589-4E04-9C50-71B6035C14AE}|Client\\Client.csproj|C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\client\\helper\\setregistry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3C49F45-2589-4E04-9C50-71B6035C14AE}|Client\\Client.csproj|solutionrelative:client\\helper\\setregistry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7767C300-5FD5-4A5D-9D4C-59559CCE48A3}|Server\\Server.csproj|C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\server\\handle packet\\handlethumbnails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7767C300-5FD5-4A5D-9D4C-59559CCE48A3}|Server\\Server.csproj|solutionrelative:server\\handle packet\\handlethumbnails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormAbout.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\Server\\Forms\\FormAbout.cs",
+              "RelativeDocumentMoniker": "Server\\Forms\\FormAbout.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\Server\\Forms\\FormAbout.cs",
+              "RelativeToolTip": "Server\\Forms\\FormAbout.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwAwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T17:26:01.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormBlockClients.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\Server\\Forms\\FormBlockClients.cs",
+              "RelativeDocumentMoniker": "Server\\Forms\\FormBlockClients.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\Server\\Forms\\FormBlockClients.cs [Design]",
+              "RelativeToolTip": "Server\\Forms\\FormBlockClients.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T17:25:39.453Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormAbout.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\Server\\Forms\\FormAbout.cs",
+              "RelativeDocumentMoniker": "Server\\Forms\\FormAbout.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\Server\\Forms\\FormAbout.cs [Design]",
+              "RelativeToolTip": "Server\\Forms\\FormAbout.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T17:25:28.193Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\Server\\Forms\\Form1.cs",
+              "RelativeDocumentMoniker": "Server\\Forms\\Form1.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\Server\\Forms\\Form1.cs [Design]",
+              "RelativeToolTip": "Server\\Forms\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T17:25:25.798Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\Client\\Program.cs",
+              "RelativeDocumentMoniker": "Client\\Program.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\Client\\Program.cs",
+              "RelativeToolTip": "Client\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T17:24:39.319Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Connection.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\Plugin\\SendFile\\SendFile\\Connection.cs",
+              "RelativeDocumentMoniker": "Plugin\\SendFile\\SendFile\\Connection.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\Plugin\\SendFile\\SendFile\\Connection.cs",
+              "RelativeToolTip": "Plugin\\SendFile\\SendFile\\Connection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T17:24:24.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClientSocket.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\Client\\Connection\\ClientSocket.cs",
+              "RelativeDocumentMoniker": "Client\\Connection\\ClientSocket.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\Client\\Connection\\ClientSocket.cs",
+              "RelativeToolTip": "Client\\Connection\\ClientSocket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T15:21:34.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Plugin.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\Plugin\\Chat\\Chat\\Plugin.cs",
+              "RelativeDocumentMoniker": "Plugin\\Chat\\Chat\\Plugin.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\Plugin\\Chat\\Chat\\Plugin.cs",
+              "RelativeToolTip": "Plugin\\Chat\\Chat\\Plugin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T17:24:18.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Packet.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\Plugin\\Chat\\Chat\\Packet.cs",
+              "RelativeDocumentMoniker": "Plugin\\Chat\\Chat\\Packet.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\Plugin\\Chat\\Chat\\Packet.cs",
+              "RelativeToolTip": "Plugin\\Chat\\Chat\\Packet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T17:24:17.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Connection.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\Plugin\\Chat\\Chat\\Connection.cs",
+              "RelativeDocumentMoniker": "Plugin\\Chat\\Chat\\Connection.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\Plugin\\Chat\\Chat\\Connection.cs",
+              "RelativeToolTip": "Plugin\\Chat\\Chat\\Connection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T17:24:13.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Clients.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\Server\\Connection\\Clients.cs",
+              "RelativeDocumentMoniker": "Server\\Connection\\Clients.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\Server\\Connection\\Clients.cs",
+              "RelativeToolTip": "Server\\Connection\\Clients.cs",
+              "ViewState": "AgIAAMkAAAAAAAAAAAAuwBEAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T02:46:35.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Listener.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\Server\\Connection\\Listener.cs",
+              "RelativeDocumentMoniker": "Server\\Connection\\Listener.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\Server\\Connection\\Listener.cs",
+              "RelativeToolTip": "Server\\Connection\\Listener.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T03:05:09.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HandleChat.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\Server\\Handle Packet\\HandleChat.cs",
+              "RelativeDocumentMoniker": "Server\\Handle Packet\\HandleChat.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\Server\\Handle Packet\\HandleChat.cs",
+              "RelativeToolTip": "Server\\Handle Packet\\HandleChat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T17:23:58.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "HandleListView.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\Server\\Handle Packet\\HandleListView.cs",
+              "RelativeDocumentMoniker": "Server\\Handle Packet\\HandleListView.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\Server\\Handle Packet\\HandleListView.cs",
+              "RelativeToolTip": "Server\\Handle Packet\\HandleListView.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T17:24:02.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "HandleFileManager.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\Server\\Handle Packet\\HandleFileManager.cs",
+              "RelativeDocumentMoniker": "Server\\Handle Packet\\HandleFileManager.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\Server\\Handle Packet\\HandleFileManager.cs",
+              "RelativeToolTip": "Server\\Handle Packet\\HandleFileManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T17:24:00.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Settings.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\Client\\Settings.cs",
+              "RelativeDocumentMoniker": "Client\\Settings.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\Client\\Settings.cs",
+              "RelativeToolTip": "Client\\Settings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T02:26:27.44Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "HandleDos.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\Server\\Handle Packet\\HandleDos.cs",
+              "RelativeDocumentMoniker": "Server\\Handle Packet\\HandleDos.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\Server\\Handle Packet\\HandleDos.cs",
+              "RelativeToolTip": "Server\\Handle Packet\\HandleDos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T17:23:59.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\Server\\Program.cs",
+              "RelativeDocumentMoniker": "Server\\Program.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\Server\\Program.cs",
+              "RelativeToolTip": "Server\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T17:23:32.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "HandleThumbnails.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\Server\\Handle Packet\\HandleThumbnails.cs",
+              "RelativeDocumentMoniker": "Server\\Handle Packet\\HandleThumbnails.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\Server\\Handle Packet\\HandleThumbnails.cs",
+              "RelativeToolTip": "Server\\Handle Packet\\HandleThumbnails.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T03:04:40.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Settings.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\Server\\Settings.cs",
+              "RelativeDocumentMoniker": "Server\\Settings.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\Server\\Settings.cs",
+              "RelativeToolTip": "Server\\Settings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T02:46:29.51Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SetRegistry.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\Client\\Helper\\SetRegistry.cs",
+              "RelativeDocumentMoniker": "Client\\Helper\\SetRegistry.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\AsyncRAT-C-Sharp-master\\AsyncRAT-C#\\Client\\Helper\\SetRegistry.cs",
+              "RelativeToolTip": "Client\\Helper\\SetRegistry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T02:26:10.47Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
